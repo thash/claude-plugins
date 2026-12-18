@@ -1,4 +1,4 @@
-# thash's Claude Code plugins
+# Claude Code plugins by thash
 
 A marketplace that lists my Claude Code plugins. Each plugin lives in its own repository; this one only points at them.
 

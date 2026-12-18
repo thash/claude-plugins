@@ -1,9 +1,9 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "thash",
-  "description": "Claude Code plugins by Takuya Hashimoto",
+  "description": "Claude Code plugins by thash",
   "owner": {
-    "name": "Takuya Hashimoto",
+    "name": "thash",
     "url": "https://github.com/thash"
   },
   "plugins": [
