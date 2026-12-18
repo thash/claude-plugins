@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "thash",
+  "description": "Claude Code plugins by Takuya Hashimoto",
+  "owner": {
+    "name": "Takuya Hashimoto",
+    "url": "https://github.com/thash"
+  },
+  "plugins": [
+    {
+      "name": "your-turn",
+      "description": "A pane beside the chat listing the sessions that wait on you, with what each one needs next",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thash/your-turn.git"
+      },
+      "homepage": "https://github.com/thash/your-turn"
+    }
+  ]
+}
