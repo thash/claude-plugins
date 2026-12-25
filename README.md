@@ -8,7 +8,7 @@ A marketplace that lists my Claude Code plugins. Each plugin lives in its own re
 claude plugin marketplace add thash/claude-plugins
 ```
 
-In the desktop app: click **+** next to the prompt box, open the plugin browser, and add `thash/claude-plugins` as a marketplace.
+To add it from the desktop app instead, follow [Find and add a plugin](https://claude.com/docs/plugins/overview#find-and-add-a-plugin) in the Claude docs. The marketplace to add is `thash/claude-plugins`.
 
 ## Plugins
 
